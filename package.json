@@ -5,9 +5,8 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "dev": " node src/index.js",
-    "start": "node src/index.js"
-
+    "dev": " node index.js",
+    "start": "node index.js"
   },
   "keywords": [],
   "author": "",
@@ -15,6 +14,7 @@
   "packageManager": "pnpm@10.26.1",
   "dependencies": {
     "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
     "express": "^5.2.1"
   }
 }
